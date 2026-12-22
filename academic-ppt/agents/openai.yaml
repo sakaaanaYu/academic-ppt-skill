@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术 PPT 排版与制作"
+  short_description: "制作可自选配色与中英文字体的学术汇报，保留原稿层级和页内引用"
+  default_prompt: "用 $academic-ppt 制作学术汇报 PPT。若未指定风格，先让我选择配色和字体。"
